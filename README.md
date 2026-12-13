@@ -1,2 +1,2 @@
 # delta-demo
-this is a demo repository for Git and Gitbash
+this is a demo repository for Git and Gitbash.
